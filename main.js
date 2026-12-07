@@ -1,6 +1,6 @@
 import {API_KEY} from "./config.js"
 
 const APIs = {
-  geocoding: (city_name) => `http://api.openweathermap.org/geo/1.0/direct?q=${city_name}&limit=1&appid=${API_KEY}`
+  geocoding: (city_name) => `https://api.openweathermap.org/data/2.5/weather?q=${city_name}&appid=${API_KEY}&units=metric`
 }
 
