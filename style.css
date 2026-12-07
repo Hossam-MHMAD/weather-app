@@ -69,7 +69,6 @@ form input[type="submit"]:hover {
 
 .weather-details div {
   background-color: rgb(184, 183, 183);
-  padding: 20px;
   flex: 1;
   border-radius: 5px;
 }
